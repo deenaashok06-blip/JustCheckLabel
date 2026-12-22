@@ -1,0 +1,58 @@
+{
+  "entities": {
+    "users": {
+      "title": "Users",
+      "description": "User profiles in the application",
+      "type": "object",
+      "properties": {
+        "uid": { "type": "string" },
+        "email": { "type": "string" },
+        "displayName": { "type": "string" },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["uid", "email"]
+    },
+    "scans": {
+      "title": "Scan History",
+      "description": "Saved ingredient scan results for products",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string" },
+        "productName": { "type": "string" },
+        "category": { "type": "string" },
+        "overallSafety": { "type": "string" },
+        "summary": { "type": "string" },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["userId", "productName", "createdAt"]
+    },
+    "ingredients": {
+      "title": "Global Ingredients Knowledge Base",
+      "description": "Unique open-source cached ingredient profiles shared across all users and scans",
+      "type": "object",
+      "properties": {
+        "name": { "type": "string" },
+        "normalizedId": { "type": "string" },
+        "category": { "type": "string" },
+        "safety": { "type": "string" },
+        "description": { "type": "string" },
+        "commonUse": { "type": "string" },
+        "sideEffects": { "type": "string" },
+        "regulatoryStatus": { "type": "string" },
+        "sources": { "type": "string" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["name", "normalizedId", "safety"]
+    }
+  },
+  "firestore": {
+    "scans/{scanId}": {
+      "schema": "scans",
+      "description": "Per-user scan history"
+    },
+    "ingredients/{ingredientId}": {
+      "schema": "ingredients",
+      "description": "Global normalized knowledge base of ingredients"
+    }
+  }
+}

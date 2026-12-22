@@ -1,0 +1,6 @@
+{
+  "name": "JustCheck",
+  "description": "Scan product labels to check for safety, allergens, and regulatory status of ingredients.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
