@@ -1,6 +1,9 @@
 # JustCheck
 
-**Know what's inside.** JustCheck is a mobile-first web and Android application that scans **Food**, **Cosmetic**, and **Medicine** product labels to evaluate ingredient safety, allergens, regulatory status, and cross-product interactions.
+**Know what's inside.** JustCheck is a mobile-first web and Android application that scans **Food**, **Cosmetic**, and **Medicine** product labels to evaluate ingredient safety, allergens, regulatory status, and cross-product interactions. 
+<img width="457" height="807" alt="image" src="https://github.com/user-attachments/assets/deceaf69-9293-4dad-badb-e4a35e72304d" />
+<img width="470" height="802" alt="image" src="https://github.com/user-attachments/assets/8d7d89e8-0713-4afd-b9ad-0f6524a06c24" />
+
 
 > **Disclaimer:** JustCheck is for **informational and educational screening only**. It is not medical advice, a clinical diagnosis, or a substitute for consulting a licensed physician, pharmacist, or dermatologist.
 
